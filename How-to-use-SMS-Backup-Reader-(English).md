@@ -1,4 +1,4 @@
-# How to use SMS Backup Reader
+# How to use SMS Backup Reader (English)
 
 
 1. Download the latest version of SMS Backup Reader: [Download latest release](https://github.com/devadvance/smsbackupreader/releases/latest)
