@@ -1,6 +1,3 @@
-# How to use SMS Backup Reader (English)
-
-
 1. Download the latest version of SMS Backup Reader: [Download latest release](https://github.com/devadvance/smsbackupreader/releases/latest)
 1. This program requires Java to run. If you do not have Java installed, please visit the Java website to obtain it: [http://www.java.com](http://www.java.com)
 1. To run, simply double-click on SMS Backup Reader. If it opens as a folder and shows you multiple files inside, then either you do not have Java installed, or you need to go back, right-click on SMS Backup Reader, and open it with Java.
